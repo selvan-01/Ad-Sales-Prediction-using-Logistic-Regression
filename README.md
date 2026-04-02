@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="thumbnail25.png" width="800">
+</p>
+
 # 🚀 AdConvert AI
 
 ### Customer Purchase Prediction using Machine Learning
@@ -110,6 +114,12 @@ streamlit run app.py
 Contributions are welcome! Feel free to fork this repository and submit a pull request.
 
 ---
+
+## 🔗 Links
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
+- 🌍 [Portfolio](https://senthamill.vercel.app/)
+- 💻 [GitHub](https://github.com/selvan-01/Ad-Sales-Prediction-using-Logistic-Regression.git)
 
 ## 📬 Contact
 
